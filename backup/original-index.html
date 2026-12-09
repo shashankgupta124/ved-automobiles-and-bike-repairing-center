@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--
+  =====================================================================
+  VED AUTOMOBILES & BIKE REPARING CENTER — single-file website
+  ---------------------------------------------------------------------
+  HOW TO EDIT (no software needed, just Notepad):
+  1. Scroll down to the <script> section near the bottom.
+  2. Find "EDIT YOUR BUSINESS DETAILS HERE" (the CONFIG block).
+  3. Fill in phone, WhatsApp, website address, review link, photos.
+     Anything left empty "" stays hidden on the website automatically.
+  4. Save the file and drag it into https://app.netlify.com/drop
+  =====================================================================
+-->
+<title>Bike Repair & Spare Parts Shop in Aligarh | Ved Automobiles & Bike Reparing Center</title>
+<meta name="description" content="Two-wheeler repair, motorcycle servicing and bike spare parts in Aligarh. Engine parts, body parts and mechanical repairs for Bajaj, TVS, Hero and Honda bikes near Etah Chungi, Grand Trunk Road.">
+<meta name="keywords" content="bike repair shop in Aligarh, bike spare parts shop in Aligarh, two wheeler repair Aligarh, motorcycle spare parts Aligarh, bike engine parts Aligarh, bike body parts Aligarh, bike mechanic Etah Chungi, motorcycle servicing Aligarh">
+<meta name="theme-color" content="#090B0F">
+<meta name="robots" content="index, follow">
+<meta name="geo.region" content="IN-UP">
+<meta name="geo.placename" content="Aligarh">
+
+<!-- Canonical + og:url are filled automatically from CONFIG.websiteUrl (see script). -->
+<link rel="canonical" id="canonical-link" href="">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+<meta property="og:site_name" content="Ved Automobiles & Bike Reparing Center">
+<meta property="og:title" content="Ved Automobiles & Bike Reparing Center — Two-Wheeler Repair & Spare Parts in Aligarh">
+<meta property="og:description" content="Bike servicing, mechanical repairs, engine parts and body spare parts for motorcycles and scooters near Etah Chungi, Grand Trunk Road, Aligarh.">
+<meta property="og:url" id="og-url" content="">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ved Automobiles & Bike Reparing Center — Aligarh">
+<meta name="twitter:description" content="Two-wheeler repair and bike spare parts near Etah Chungi, Grand Trunk Road, Aligarh.">
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 3 57 17.5v29L32 61 7 46.5v-29z' fill='%23090B0F' stroke='%23F97316' stroke-width='4'/%3E%3Cpath d='M19 21h8l5 15 5-15h8L35.5 45h-7z' fill='%23F97316'/%3E%3C/svg%3E">
+
+<!-- Fonts are optional: if they fail to load, system fonts are used. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+<!-- Structured data: ONLY verified facts. Phone/URL are added by the script when you fill them in. -->
+<script type="application/ld+json" id="ld-json">
+{
+  "@context": "https://schema.org",
+  "@type": ["AutoRepair", "AutoPartsStore"],
+  "name": "Ved Automobiles & Bike Reparing Center",
+  "description": "Two-wheeler repair, motorcycle and scooter servicing, and bike spare parts including engine and body parts in Aligarh.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Grand Trunk Rd, Ram Sanehi Dham Colony, New, Etah Chungi",
+    "addressLocality": "Aligarh",
+    "addressRegion": "Uttar Pradesh",
+    "postalCode": "202001",
+    "addressCountry": "IN"
+  },
+  "areaServed": "Aligarh",
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=Ved%20Automobiles%20%26%20Bike%20Reparing%20Center%2C%20Grand%20Trunk%20Rd%2C%20Ram%20Sanehi%20Dham%20Colony%2C%20New%2C%20Etah%20Chungi%2C%20Aligarh%2C%20Uttar%20Pradesh%20202001"
+}
+</script>
+
+<style>
+/* ============ DESIGN TOKENS ============ */
+:root{
+  --black:#090B0F; --charcoal:#111827; --char-2:#1a2231; --orange:#F97316; --orange-d:#c2560c;
+  --white:#FFFFFF; --grey:#F3F4F6; --grey-2:#E5E7EB; --muted:#9CA3AF; --ink-soft:#4B5563;
+  --line:rgba(255,255,255,.10);
+  --display:"Archivo", "Arial Narrow", system-ui, sans-serif;
+  --mono:"JetBrains Mono", ui-monospace, Consolas, monospace;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --radius:18px;
+  --pad:clamp(1.15rem, 4vw, 3rem);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--display);font-variation-settings:"wdth" 100;color:var(--charcoal);background:var(--grey);line-height:1.6;font-size:1rem;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+::selection{background:var(--orange);color:var(--black)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:1320px;margin:0 auto;padding:0 var(--pad)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.is-hidden{display:none!important}
+.eyebrow{font-family:var(--mono);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--orange);display:inline-flex;align-items:center;gap:.6rem}
+.eyebrow::before{content:"";width:28px;height:2px;background:currentColor}
+.h2{font-size:clamp(2.1rem,6vw,4.6rem);line-height:.95;letter-spacing:-.02em;font-weight:850;font-variation-settings:"wdth" 118;margin:.9rem 0 0;text-transform:uppercase}
+.lead{font-size:clamp(1rem,1.4vw,1.15rem);color:var(--ink-soft);max-width:56ch}
+
+/* ============ BUTTONS ============ */
+.btn{--bg:var(--orange);--fg:var(--black);position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.7rem;min-height:54px;padding:0 1.6rem;border-radius:999px;background:var(--bg);color:var(--fg);font-weight:750;font-size:1rem;text-decoration:none;white-space:nowrap;border:0;cursor:pointer;overflow:hidden;isolation:isolate;transition:transform .5s var(--ease),box-shadow .5s var(--ease);font-family:inherit}
+.btn::after{content:"";position:absolute;inset:0;background:var(--white);transform:translateY(101%);transition:transform .55s var(--ease);z-index:-1;border-radius:inherit}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 34px -12px rgba(249,115,22,.6)}
+.btn:hover::after{transform:translateY(0)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;flex:none;transition:transform .5s var(--ease)}
+.btn:hover svg{transform:translateX(3px) rotate(-8deg)}
+.btn--ghost{--bg:transparent;--fg:var(--white);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
+.btn--ghost::after{background:var(--white)}
+.btn--ghost:hover{--fg:var(--black);box-shadow:inset 0 0 0 1.5px var(--white)}
+.btn--dark{--bg:var(--black);--fg:var(--white)}
+.btn--dark::after{background:var(--orange)}
+.btn--dark:hover{--fg:var(--black)}
+.btn--wa{--bg:#25D366;--fg:#062b14}
+
+/* ============ HEADER ============ */
+.header{position:fixed;inset:0 0 auto;z-index:50;transition:background-color .4s,backdrop-filter .4s,border-color .4s;border-bottom:1px solid transparent}
+.header.scrolled{background:rgba(9,11,15,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-color:var(--line)}
+.header__in{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:76px}
+.brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:var(--white);min-width:0}
+.brand svg{width:40px;height:40px;flex:none;transition:transform .8s var(--ease)}
+.brand:hover svg{transform:rotate(60deg)}
+.brand b{display:block;font-weight:850;font-variation-settings:"wdth" 120;letter-spacing:.02em;font-size:1.02rem;line-height:1.05;text-transform:uppercase}
+.brand small{display:block;font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;color:#cbd5e1;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{position:relative;color:#e5e7eb;text-decoration:none;font-size:.92rem;font-weight:550;padding:.5rem .8rem}
+.nav a::after{content:"";position:absolute;left:.8rem;right:.8rem;bottom:.25rem;height:2px;background:var(--orange);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+.nav a:hover::after,.nav a.active::after{transform:scaleX(1);transform-origin:left}
+.header .btn{min-height:46px;padding:0 1.2rem;font-size:.92rem}
+.burger{display:none;width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,255,255,.3);background:transparent;cursor:pointer;position:relative;flex:none}
+.burger span{position:absolute;left:14px;right:14px;height:2px;background:var(--white);transition:transform .5s var(--ease),top .5s var(--ease)}
+.burger span:nth-child(1){top:19px}.burger span:nth-child(2){top:27px}
+.menu-open .burger span:nth-child(1){top:23px;transform:rotate(45deg)}
+.menu-open .burger span:nth-child(2){top:23px;transform:rotate(-45deg)}
+.drawer{position:fixed;inset:0;z-index:45;background:var(--black);padding:110px var(--pad) 2rem;display:flex;flex-direction:column;gap:2rem;clip-path:circle(0 at calc(100% - 44px) 38px);transition:clip-path .8s var(--ease);visibility:hidden}
+.menu-open .drawer{clip-path:circle(150% at calc(100% - 44px) 38px);visibility:visible}
+.drawer nav{display:flex;flex-direction:column}
+.drawer nav a{color:var(--white);text-decoration:none;font-size:clamp(2rem,9vw,3rem);font-weight:850;font-variation-settings:"wdth" 120;text-transform:uppercase;line-height:1.25;border-bottom:1px solid var(--line);padding:.35rem 0;display:flex;justify-content:space-between;align-items:center}
+.drawer nav a span{font-family:var(--mono);font-size:.8rem;color:var(--orange);font-weight:400}
+.drawer .addr-mini{color:#cbd5e1;font-size:.95rem}
+
+/* ============ HERO ============ */
+.hero{position:relative;min-height:100svh;background:var(--black);color:var(--white);overflow:hidden;display:flex;align-items:center;padding:120px 0 70px}
+.hero__grid{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(ellipse at 70% 45%,#000 0%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 70% 45%,#000 0%,transparent 70%);opacity:.55}
+.hero__glow{position:absolute;width:70vmax;height:70vmax;right:-22vmax;top:-12vmax;background:radial-gradient(circle,rgba(249,115,22,.28),transparent 60%);pointer-events:none}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero__in{position:relative;display:block;width:100%}
+.hero__in > div:first-child{position:relative;z-index:2}
+main{overflow-x:clip}
+.loc-pill{display:inline-flex;align-items:center;gap:.55rem;padding:.45rem .9rem .45rem .55rem;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:#e5e7eb}
+.loc-pill i{width:22px;height:22px;border-radius:50%;background:var(--orange);display:grid;place-items:center;position:relative}
+.loc-pill i::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid var(--orange);animation:ping 2.2s var(--ease) infinite}
+@keyframes ping{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.7);opacity:0}}
+.loc-pill svg{width:12px;height:12px}
+.h1{margin:1.4rem 0 1.4rem;font-weight:900;font-variation-settings:"wdth" 125;text-transform:uppercase;line-height:.9;letter-spacing:-.025em;font-size:clamp(2rem,8.4vw,6rem)}
+.line{display:block;overflow:hidden;padding-bottom:.06em}
+.line > span{display:block;transform:translateY(0)}
+.js .line > span{animation:rise 1.25s var(--ease) both}
+.js .line:nth-child(2) > span{animation-delay:.12s}
+.js .line:nth-child(3) > span{animation-delay:.24s}
+.js .line:nth-child(4) > span{animation-delay:.36s}
+.highlight{font-family:var(--mono);font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin:0 0 .8rem;display:flex;align-items:center;gap:.6rem}
+.highlight::before{content:"";width:10px;height:10px;background:var(--orange);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);flex:none}
+@keyframes rise{from{transform:translateY(108%) skewY(6deg)}to{transform:translateY(0) skewY(0)}}
+.h1 .o{color:var(--orange)}
+.h1 .stroke{color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.85)}
+.hero p.sub{font-size:clamp(1rem,1.5vw,1.2rem);color:#d1d5db;max-width:52ch;margin:0 0 2rem}
+.fade-up{animation:fadeUp 1.1s var(--ease) both}
+.d1{animation-delay:.5s}.d2{animation-delay:.65s}.d3{animation-delay:.8s}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.ctas{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero__meta{display:flex;gap:2rem;margin-top:2.6rem;padding-top:1.4rem;border-top:1px solid var(--line);flex-wrap:wrap}
+.hero__meta div{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:#9CA3AF}
+.hero__meta strong{display:block;color:var(--white);font-family:var(--display);font-size:1rem;letter-spacing:0;text-transform:none;font-weight:650;margin-top:.2rem}
+
+/* hero visual: CSS/SVG wheel */
+.wheel-stage{position:absolute;right:-4vw;top:-20px;aspect-ratio:1;width:min(46vw,640px);perspective:1200px;z-index:1}
+.wheel-tilt{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .9s var(--ease)}
+.wheel-tilt svg{position:absolute;inset:0;width:100%;height:100%}
+.spin{animation:spin 26s linear infinite;transform-origin:50% 50%}
+.spin-r{animation:spin 60s linear infinite reverse;transform-origin:50% 50%}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wheel-in{animation:wheelIn 1.6s var(--ease) .2s both}
+@keyframes wheelIn{from{opacity:0;transform:scale(.82) rotate(-40deg)}to{opacity:1;transform:none}}
+.tag{position:absolute;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#e5e7eb;background:rgba(17,24,39,.75);border:1px solid var(--line);padding:.45rem .75rem;border-radius:8px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transform:translateZ(60px)}
+.tag b{color:var(--orange);font-weight:600}
+.tag--a{left:-2%;top:18%}.tag--b{right:12%;bottom:12%}
+.scroll-cue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);width:26px;height:42px;border:1.5px solid rgba(255,255,255,.35);border-radius:20px}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:8px;width:3px;height:8px;margin-left:-1.5px;background:var(--orange);border-radius:2px;animation:cue 1.8s var(--ease) infinite}
+@keyframes cue{0%{transform:translateY(0);opacity:1}100%{transform:translateY(14px);opacity:0}}
+
+/* ============ MARQUEE ============ */
+.marquee{background:var(--orange);color:var(--black);overflow:hidden;border-block:1px solid var(--black);transform:rotate(-1.2deg);margin:-14px -10px 0;position:relative;z-index:3}
+.marquee__track{display:flex;width:max-content;animation:marq 48s linear infinite}
+.marquee__track span{display:flex;align-items:center;gap:2.2rem;padding:1.05rem 1.1rem;font-weight:850;font-variation-settings:"wdth" 125;text-transform:uppercase;font-size:clamp(1.1rem,2.4vw,1.7rem);white-space:nowrap}
+.marquee__track span::after{content:"";width:14px;height:14px;background:var(--black);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+@keyframes marq{to{transform:translateX(-50%)}}
+.marquee:hover .marquee__track{animation-play-state:paused}
+
+/* ============ SECTIONS ============ */
+section{scroll-margin-top:70px}
+.sec{padding:clamp(5rem,10vw,8.5rem) 0}
+.sec-head{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:end;margin-bottom:clamp(2.5rem,5vw,4rem)}
+
+/* reveal (content is visible without JS; JS adds the motion) */
+.js .rv{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1.1s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv-d1{transition-delay:.08s}.js .rv-d2{transition-delay:.16s}.js .rv-d3{transition-delay:.24s}
+
+/* Services bento */
+.services{background:var(--grey)}
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{position:relative;background:var(--white);border-radius:var(--radius);padding:1.8rem;min-height:250px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--grey-2);overflow:hidden;transition:transform .6s var(--ease),box-shadow .6s var(--ease),border-color .4s}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(17,24,39,.35);border-color:transparent}
+.card__no{font-family:var(--mono);font-size:.78rem;color:var(--ink-soft);letter-spacing:.12em}
+.card__ic{width:56px;height:56px;border-radius:14px;background:var(--grey);display:grid;place-items:center;transition:background-color .5s,transform .6s var(--ease)}
+.card__ic svg{width:28px;height:28px;stroke:var(--charcoal);transition:stroke .5s}
+.card:hover .card__ic{background:var(--orange);transform:rotate(-8deg) scale(1.05)}
+.card:hover .card__ic svg{stroke:var(--black)}
+.card h3{font-size:1.35rem;line-height:1.1;margin:1.6rem 0 .5rem;font-weight:800;font-variation-settings:"wdth" 112;text-transform:uppercase}
+.card p{margin:0;color:var(--ink-soft);font-size:.98rem}
+.card__top{display:flex;justify-content:space-between;align-items:flex-start}
+.card::before{content:"";position:absolute;left:0;bottom:0;height:4px;width:100%;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease)}
+.card:hover::before{transform:scaleX(1)}
+.card--intro{background:var(--charcoal);color:var(--white);border-color:var(--charcoal)}
+.card--intro p{color:#d1d5db}
+.card--intro h3{font-size:1.6rem}
+.card--cta{grid-column:span 2;background:var(--black);color:var(--white);border-color:var(--black);flex-direction:row;align-items:flex-end;gap:2rem;background-image:repeating-linear-gradient(-45deg,transparent 0 22px,rgba(249,115,22,.07) 22px 44px)}
+.card--cta h3{font-size:clamp(1.6rem,3vw,2.4rem);margin:0 0 .6rem}
+.card--cta p{color:#d1d5db;max-width:44ch}
+.note{display:flex;gap:.6rem;align-items:flex-start;margin-top:1.5rem;font-size:.88rem;color:var(--ink-soft);font-family:var(--mono)}
+.note::before{content:"i";flex:none;width:20px;height:20px;border-radius:50%;background:var(--charcoal);color:var(--white);display:grid;place-items:center;font-size:.72rem}
+
+/* Brands */
+.brands{background:var(--black);color:var(--white);position:relative;overflow:hidden}
+.brands .lead{color:#cbd5e1}
+.brand-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.bcard{position:relative;aspect-ratio:4/5;border-radius:var(--radius);background:var(--charcoal);border:1px solid var(--line);padding:1.4rem;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;isolation:isolate;transition:transform .7s var(--ease),border-color .5s,box-shadow .7s var(--ease)}
+.bcard::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 120%,rgba(249,115,22,.35),transparent 60%);opacity:.35;transition:opacity .7s;z-index:-1}
+.bcard:hover{transform:translateY(-8px);border-color:var(--orange);box-shadow:0 30px 60px -30px rgba(249,115,22,.45)}
+.bcard:hover::before{opacity:1}
+.bcard__top{display:flex;justify-content:space-between;font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;color:#9CA3AF;text-transform:uppercase}
+.bcard__name{font-size:clamp(1.8rem,3.3vw,3rem);font-weight:900;font-variation-settings:"wdth" 125;letter-spacing:-.02em;line-height:.9;margin:0;transition:transform .7s var(--ease)}
+.bcard:hover .bcard__name{transform:translateY(-6px)}
+.bcard__name span{display:block;width:42px;height:4px;background:var(--orange);margin-top:.9rem;transition:width .7s var(--ease)}
+.bcard:hover .bcard__name span{width:100%}
+.bcard__sub{font-size:.88rem;color:#cbd5e1;margin:.9rem 0 0}
+.bcard__wheel{position:absolute;right:-28%;top:-18%;width:78%;opacity:.13;z-index:-1;transition:opacity .6s}
+.bcard:hover .bcard__wheel{opacity:.3;animation:spin 9s linear infinite}
+.disclaimer{margin:1.6rem 0 0;font-family:var(--mono);font-size:.76rem;color:#9CA3AF;letter-spacing:.04em}
+
+/* Spare parts */
+.parts{background:var(--white)}
+.parts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pcard{border-radius:var(--radius);border:1px solid var(--grey-2);background:var(--grey);overflow:hidden;transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+.pcard:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(17,24,39,.35)}
+.pcard__art{aspect-ratio:16/9;background:radial-gradient(circle at 50% 40%,#2a3446 0%,var(--black) 70%);display:grid;place-items:center;position:relative;overflow:hidden}
+.pcard__art::after{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:28px 28px;opacity:.5}
+.pcard__art svg{width:34%;max-width:96px;height:auto;stroke:var(--orange);position:relative;z-index:1;transition:transform .8s var(--ease)}
+.pcard:hover .pcard__art svg{transform:scale(1.12) rotate(-10deg)}
+.pcard__body{padding:1.2rem 1.3rem 1.4rem}
+.pcard h3{margin:0 0 .35rem;font-size:1.15rem;line-height:1.15;font-weight:800;font-variation-settings:"wdth" 110;text-transform:uppercase}
+.pcard p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.parts-cta{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;margin-top:16px;padding:1.6rem 1.8rem;border-radius:var(--radius);background:var(--orange);color:var(--black)}
+.parts-cta h3{margin:0;font-size:clamp(1.3rem,2.6vw,2rem);font-weight:900;font-variation-settings:"wdth" 120;text-transform:uppercase;line-height:1}
+.parts-cta p{margin:.4rem 0 0;font-size:.95rem}
+
+/* Why visit */
+.why{background:var(--black);color:var(--white);position:relative;overflow:hidden}
+.why .lead{color:#cbd5e1}
+.why-list{border-top:1px solid var(--line)}
+.why-row{display:grid;grid-template-columns:90px 1fr 1fr;gap:2rem;align-items:center;padding:2.2rem 0;border-bottom:1px solid var(--line);position:relative}
+.why-row::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(249,115,22,.14),transparent 70%);opacity:0;transition:opacity .6s}
+.why-row:hover::before{opacity:1}
+.why-row .n{font-family:var(--mono);color:var(--orange);font-size:.9rem;position:relative}
+.why-row h3{margin:0;font-size:clamp(1.5rem,3.4vw,2.6rem);line-height:1;font-weight:850;font-variation-settings:"wdth" 120;text-transform:uppercase;position:relative;transition:transform .6s var(--ease)}
+.why-row:hover h3{transform:translateX(12px)}
+.why-row p{margin:0;color:#cbd5e1;position:relative}
+
+/* Steps */
+.steps-sec{background:var(--white)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;position:relative}
+.road{position:absolute;left:8%;right:8%;top:58px;height:6px;background:var(--charcoal);border-radius:6px;overflow:hidden}
+.road::after{content:"";position:absolute;inset:2px 0;background:repeating-linear-gradient(90deg,var(--orange) 0 26px,transparent 26px 50px);animation:lane 2.2s linear infinite}
+@keyframes lane{to{transform:translateX(50px)}}
+.step{position:relative;padding:0 .4rem}
+.step__badge{width:116px;height:116px;border-radius:50%;background:var(--black);color:var(--white);display:grid;place-items:center;position:relative;border:6px solid var(--white);box-shadow:0 0 0 1px var(--grey-2);transition:transform .7s var(--ease)}
+.step:hover .step__badge{transform:rotate(-12deg) scale(1.04)}
+.step__badge b{font-size:2.6rem;font-weight:900;font-variation-settings:"wdth" 125;line-height:1}
+.step__badge::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px dashed var(--orange);opacity:.0;transition:opacity .5s}
+.step:hover .step__badge::after{opacity:1;animation:spin 8s linear infinite}
+.step h3{font-size:1.45rem;text-transform:uppercase;font-weight:850;font-variation-settings:"wdth" 115;margin:1.4rem 0 .5rem;line-height:1.05}
+.step p{margin:0;color:var(--ink-soft);max-width:34ch}
+
+/* Gallery */
+.gallery{background:var(--grey)}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gal figure{margin:0;position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;background:var(--charcoal)}
+.gal figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .8s;filter:grayscale(.35) contrast(1.05)}
+.gal figure:hover img{transform:scale(1.06);filter:none}
+.gal figcaption{position:absolute;left:12px;bottom:12px;font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;background:rgba(9,11,15,.8);color:var(--white);padding:.4rem .7rem;border-radius:8px}
+
+/* Trust */
+.trust{background:var(--white);padding:clamp(3.5rem,7vw,5rem) 0;border-top:1px solid var(--grey-2)}
+.trust__in{display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.trust h2{margin:0;font-size:clamp(1.4rem,3vw,2.1rem);font-weight:800;font-variation-settings:"wdth" 112;text-transform:uppercase;line-height:1.1;max-width:24ch}
+.rating{display:inline-flex;align-items:center;gap:.7rem;font-family:var(--mono);font-size:.82rem;color:var(--ink-soft);margin-top:.8rem}
+.stars{color:var(--orange);letter-spacing:2px;font-size:1rem}
+
+/* Location */
+.location{background:var(--black);color:var(--white)}
+.loc-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:16px}
+.addr-card{background:var(--charcoal);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.5rem,3vw,2.6rem);display:flex;flex-direction:column;gap:1.6rem}
+.addr{font-style:normal;font-size:clamp(1.2rem,2.2vw,1.6rem);line-height:1.35;font-weight:600}
+.addr-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.copy-btn{display:inline-flex;align-items:center;gap:.55rem;min-height:54px;padding:0 1.3rem;border-radius:999px;background:transparent;border:1.5px solid rgba(255,255,255,.3);color:var(--white);font:inherit;font-weight:650;cursor:pointer;transition:background-color .4s,border-color .4s,color .4s}
+.copy-btn:hover{background:var(--white);color:var(--black);border-color:var(--white)}
+.copy-btn svg{width:18px;height:18px}
+.copy-btn.ok{background:var(--orange);border-color:var(--orange);color:var(--black)}
+.map{border-radius:var(--radius);overflow:hidden;min-height:420px;position:relative;border:1px solid var(--line);background:var(--charcoal)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) invert(.92) contrast(.9) hue-rotate(180deg)}
+.map:hover iframe{filter:none}
+.map iframe{transition:filter .8s}
+.contact-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.kv{font-family:var(--mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:#9CA3AF;margin:0 0 .5rem}
+
+/* FAQ */
+.faq{background:var(--grey)}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem}
+details{border-bottom:1px solid #d1d5db}
+details:first-of-type{border-top:1px solid #d1d5db}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.5rem 0;font-weight:750;font-size:clamp(1.05rem,1.8vw,1.3rem);min-height:64px}
+summary::-webkit-details-marker{display:none}
+summary .pm{flex:none;width:38px;height:38px;border-radius:50%;background:var(--white);border:1px solid var(--grey-2);position:relative;transition:background-color .4s,transform .6s var(--ease)}
+summary .pm::before,summary .pm::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--charcoal);transition:transform .5s var(--ease)}
+summary .pm::after{transform:rotate(90deg)}
+details[open] summary .pm{background:var(--orange);transform:rotate(180deg)}
+details[open] summary .pm::after{transform:rotate(0)}
+details .ans{padding:0 0 1.6rem;color:var(--ink-soft);max-width:62ch}
+details .ans a{color:var(--orange-d);font-weight:650}
+
+/* Footer */
+.footer{background:var(--black);color:#cbd5e1;padding:5rem 0 6.5rem;overflow:hidden;position:relative}
+.foot-top{display:grid;grid-template-columns:1.3fr .7fr .9fr;gap:2.5rem;padding-bottom:3rem;border-bottom:1px solid var(--line)}
+.footer h4{font-family:var(--mono);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin:0 0 1rem;font-weight:600}
+.footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.footer ul a{text-decoration:none;transition:color .3s}
+.footer ul a:hover{color:var(--orange)}
+.wordmark{font-weight:900;font-variation-settings:"wdth" 125;text-transform:uppercase;font-size:clamp(3.4rem,15vw,13rem);line-height:.82;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.22);margin:2.5rem 0 1.5rem;white-space:nowrap;user-select:none}
+.wordmark span{color:var(--orange);-webkit-text-stroke:0}
+.foot-bot{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.88rem}
+
+/* Mobile sticky action bar */
+.dock{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;display:none;gap:8px;padding:8px;border-radius:999px;background:rgba(9,11,15,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);transform:translateY(140%);transition:transform .7s var(--ease)}
+.dock.show{transform:none}
+.dock .btn{flex:1;min-height:52px;padding:0 1rem}
+
+/* Progress bar */
+.progress{position:fixed;left:0;top:0;height:3px;background:var(--orange);z-index:60;width:100%;transform-origin:left;transform:scaleX(0)}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:1024px){
+  .nav,.header .btn{display:none}
+  .burger{display:block}
+  .wheel-stage{right:-30%;top:-40px;width:85vw;max-width:520px;opacity:.28;pointer-events:none}
+  .tag{display:none}
+  .sec-head,.faq-grid,.loc-grid,.foot-top{grid-template-columns:1fr}
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .card--cta,.bento .card:first-child{grid-column:span 2}
+  .brand-grid,.parts-grid{grid-template-columns:repeat(2,1fr)}
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .dock{display:flex}
+}
+@media (max-width:720px){
+  .bento,.gal,.steps{grid-template-columns:1fr}
+  .card--cta,.bento .card:first-child{grid-column:auto}
+  .card--cta{flex-direction:column;align-items:flex-start}
+  .brand-grid{gap:10px}
+  .bcard{aspect-ratio:1/1.05;padding:1rem}
+  .bcard__name{font-size:clamp(1.3rem,6.6vw,2rem)}
+  .bcard__sub{font-size:.78rem}
+  .parts-grid{gap:10px}
+  .pcard__body{padding:.9rem .9rem 1rem}
+  .pcard h3{font-size:.92rem;font-variation-settings:"wdth" 100}
+  .pcard p{font-size:.82rem}
+  .parts-cta{padding:1.4rem}
+  .parts-cta .btn{width:100%}
+  .card{min-height:0}
+  .road{left:56px;right:auto;top:0;bottom:0;width:6px;height:auto}
+  .road::after{inset:0 1px;background:repeating-linear-gradient(180deg,var(--orange) 0 26px,transparent 26px 50px);animation:lane-v 2.2s linear infinite}
+  @keyframes lane-v{to{transform:translateY(50px)}}
+  .steps{gap:2.5rem}
+  .step{display:grid;grid-template-columns:116px 1fr;gap:1.2rem;align-items:center}
+  .step h3{margin-top:0}
+  .why-row{grid-template-columns:1fr;gap:.8rem;padding:1.8rem 0}
+  .hero{padding-top:110px}
+  .ctas .btn{flex:1 1 100%}
+  .hero__meta{gap:1.2rem}
+  .map{min-height:320px}
+  .brand small{max-width:44vw}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a href="#home" class="brand" data-testid="brand-logo" aria-label="Ved Automobiles & Bike Reparing Center — home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 3 57 17.5v29L32 61 7 46.5v-29z" fill="#111827" stroke="#F97316" stroke-width="3"/><path d="M19 21h8l5 15 5-15h8L35.5 45h-7z" fill="#F97316"/></svg>
+      <span><b>Ved Automobiles</b><small>& Bike Reparing Center</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#home" data-testid="nav-home">Home</a>
+      <a href="#services" data-testid="nav-services">Services</a>
+      <a href="#parts" data-testid="nav-parts">Spare Parts</a>
+      <a href="#why" data-testid="nav-why">Why Visit Us</a>
+      <a href="#gallery" data-testid="nav-gallery" data-gallery-link>Gallery</a>
+      <a href="#location" data-testid="nav-location">Location</a>
+      <a href="#contact" data-testid="nav-contact">Contact</a>
+    </nav>
+    <div style="display:flex;gap:.6rem;align-items:center">
+      <a class="btn js-directions" href="#" target="_blank" rel="noopener" data-testid="header-directions-btn">Get Directions
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg></a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer" data-testid="mobile-menu-toggle"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <a href="#home" data-testid="mnav-home">Home <span>01</span></a>
+    <a href="#services" data-testid="mnav-services">Services <span>02</span></a>
+    <a href="#parts" data-testid="mnav-parts">Spare Parts <span>03</span></a>
+    <a href="#why" data-testid="mnav-why">Why Visit Us <span>04</span></a>
+    <a href="#gallery" data-testid="mnav-gallery" data-gallery-link>Gallery <span>05</span></a>
+    <a href="#location" data-testid="mnav-location">Location <span>06</span></a>
+    <a href="#contact" data-testid="mnav-contact">Contact <span>07</span></a>
+  </nav>
+  <a class="btn js-directions" href="#" target="_blank" rel="noopener" data-testid="drawer-directions-btn">Get Directions</a>
+  <p class="addr-mini js-address"></p>
+</div>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="home" aria-labelledby="hero-title">
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="wrap hero__in">
+    <div>
+      <span class="loc-pill fade-up" data-testid="hero-location-indicator"><i><svg viewBox="0 0 24 24" fill="#090B0F"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></i>Etah Chungi, Aligarh</span>
+      <h1 class="h1" id="hero-title" data-testid="hero-heading">
+        <span class="line"><span>Complete</span></span>
+        <span class="line"><span class="stroke">Two-Wheeler</span></span>
+        <span class="line"><span>Repair <span class="o">&amp;</span></span></span>
+        <span class="line"><span class="o">Spare Parts</span></span>
+      </h1>
+      <p class="highlight fade-up d1" data-testid="hero-highlight">Your Local Destination for Bike Repairs &amp; Spare Parts</p>
+      <p class="sub fade-up d1">Bike servicing, mechanical repairs, engine parts and body spare parts — all at Ved Automobiles &amp; Bike Reparing Center in Aligarh.</p>
+      <div class="ctas fade-up d2">
+        <a class="btn js-directions" href="#" target="_blank" rel="noopener" data-testid="hero-directions-btn">Get Directions
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg></a>
+        <a class="btn btn--ghost" href="#services" data-testid="hero-services-btn">Explore Our Services</a>
+        <a class="btn btn--ghost" href="#parts" data-testid="hero-parts-btn">View Spare Parts</a>
+        <a class="btn btn--ghost js-call is-hidden" href="#" data-testid="hero-call-btn">Call Now
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+      </div>
+      <div class="hero__meta fade-up d3">
+        <div>Where<strong>Grand Trunk Road</strong></div>
+        <div>Landmark<strong>Near Etah Chungi</strong></div>
+        <div>For<strong>Motorcycles &amp; Scooters</strong></div>
+      </div>
+    </div>
+
+    <!-- Decorative CSS/SVG wheel (illustration, not a photo of the business) -->
+    <div class="wheel-stage" id="wheelStage" aria-hidden="true">
+      <div class="wheel-tilt" id="wheelTilt">
+        <div class="wheel-in" style="position:absolute;inset:0">
+          <svg viewBox="0 0 400 400" class="spin-r">
+            <g fill="none" stroke="#F97316" stroke-width="2">
+              <circle cx="200" cy="200" r="194" stroke-opacity=".25" stroke-dasharray="2 10"/>
+            </g>
+            <g stroke="#F97316" stroke-width="3">
+              <line x1="200" y1="4" x2="200" y2="22"/><line x1="200" y1="378" x2="200" y2="396"/>
+              <line x1="4" y1="200" x2="22" y2="200"/><line x1="378" y1="200" x2="396" y2="200"/>
+            </g>
+          </svg>
+          <svg viewBox="0 0 400 400" class="spin">
+            <defs>
+              <radialGradient id="tyre" cx="50%" cy="50%" r="50%"><stop offset="80%" stop-color="#1f2937"/><stop offset="100%" stop-color="#0b0e14"/></radialGradient>
+            </defs>
+            <circle cx="200" cy="200" r="172" fill="url(#tyre)"/>
+            <circle cx="200" cy="200" r="172" fill="none" stroke="#2d3748" stroke-width="22" stroke-dasharray="6 8"/>
+            <circle cx="200" cy="200" r="134" fill="#090B0F" stroke="#374151" stroke-width="3"/>
+            <circle cx="200" cy="200" r="96" fill="none" stroke="#F97316" stroke-width="3"/>
+            <g fill="#111827" stroke="#F97316" stroke-width="1.5">
+              <circle cx="200" cy="130" r="7"/><circle cx="200" cy="270" r="7"/><circle cx="130" cy="200" r="7"/><circle cx="270" cy="200" r="7"/>
+              <circle cx="150.5" cy="150.5" r="7"/><circle cx="249.5" cy="249.5" r="7"/><circle cx="249.5" cy="150.5" r="7"/><circle cx="150.5" cy="249.5" r="7"/>
+            </g>
+            <g stroke="#9CA3AF" stroke-width="5" stroke-linecap="round">
+              <line x1="200" y1="200" x2="200" y2="70"/><line x1="200" y1="200" x2="312.6" y2="265"/><line x1="200" y1="200" x2="87.4" y2="265"/>
+              <line x1="200" y1="200" x2="312.6" y2="135"/><line x1="200" y1="200" x2="87.4" y2="135"/><line x1="200" y1="200" x2="200" y2="330"/>
+            </g>
+            <circle cx="200" cy="200" r="38" fill="#F97316"/>
+            <path d="M200 176 221 188v24l-21 12-21-12v-24z" fill="#090B0F"/>
+            <circle cx="200" cy="200" r="7" fill="#F97316"/>
+          </svg>
+        </div>
+        <span class="tag tag--a"><b>●</b> GT Road · Aligarh</span>
+        <span class="tag tag--b">Repair <b>/</b> Spare Parts</span>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Bike Repair Aligarh</span><span>Bike Spare Parts</span><span>Engine Parts</span><span>Body Parts</span><span>Motorcycle Servicing</span><span>Etah Chungi</span>
+    <span>Bike Repair Aligarh</span><span>Bike Spare Parts</span><span>Engine Parts</span><span>Body Parts</span><span>Motorcycle Servicing</span><span>Etah Chungi</span>
+  </div>
+</div>
+
+<!-- ============ SERVICES ============ -->
+<section class="sec services" id="services" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv">
+        <span class="eyebrow">Two-wheeler repair</span>
+        <h2 class="h2" id="services-title">Our services<br>&amp; spare parts</h2>
+      </div>
+      <p class="lead rv rv-d1">Motorcycle and scooter servicing, repairs and spare parts at our workshop near Etah Chungi, Aligarh. Bring your bike and tell us what you need.</p>
+    </div>
+    <div class="bento" id="serviceGrid" data-testid="services-grid">
+      <!-- Service cards are inserted here from CONFIG.services -->
+    </div>
+    <p class="note" data-testid="services-note">Availability of a particular repair or spare part should be confirmed at the workshop.</p>
+  </div>
+</section>
+
+<!-- ============ BRANDS ============ -->
+<section class="sec brands" id="brands" aria-labelledby="brands-title">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="wrap" style="position:relative">
+    <div class="sec-head">
+      <div class="rv"><span class="eyebrow">Popular brands</span><h2 class="h2" id="brands-title">Bike brands<br>we work with</h2></div>
+      <p class="lead rv rv-d1">Two-wheeler servicing, repair and spare parts enquiries for popular bike brands.</p>
+    </div>
+    <div class="brand-grid" id="brandGrid" data-testid="brands-grid"><!-- Brand cards are inserted here from CONFIG.brands --></div>
+    <p class="disclaimer" data-testid="brands-disclaimer">Brand names are used for identification purposes only.</p>
+  </div>
+</section>
+
+<!-- ============ SPARE PARTS ============ -->
+<section class="sec parts" id="parts" aria-labelledby="parts-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><span class="eyebrow">Spare parts</span><h2 class="h2" id="parts-title">Bike spare parts<br>&amp; components</h2></div>
+      <p class="lead rv rv-d1">Explore engine-related, body-related and general replacement parts for motorcycles and scooters.</p>
+    </div>
+    <div class="parts-grid" id="partsGrid" data-testid="parts-grid"><!-- Part categories are inserted here from CONFIG.parts --></div>
+    <div class="parts-cta rv">
+      <div><h3>Need a specific part?</h3><p>Ask at the workshop about the part your motorcycle or scooter needs.</p></div>
+      <a class="btn btn--dark js-parts-enquire" href="#contact" data-testid="parts-enquire-btn">Enquire About Spare Parts</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY VISIT ============ -->
+<section class="sec why" id="why" aria-labelledby="why-title">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="wrap" style="position:relative">
+    <div class="sec-head">
+      <div class="rv"><span class="eyebrow">Why visit us</span><h2 class="h2" id="why-title">Right on the<br>GT Road</h2></div>
+      <p class="lead rv rv-d1">A neighbourhood two-wheeler workshop and spare parts shop that is simple to find for riders around Etah Chungi.</p>
+    </div>
+    <div class="why-list">
+      <div class="why-row rv" data-testid="why-local"><span class="n">01</span><h3>Local Workshop in Aligarh</h3><p>A bike repair and spare parts workshop based in Aligarh for motorcycle and scooter riders in and around the city.</p></div>
+      <div class="why-row rv" data-testid="why-location"><span class="n">02</span><h3>Convenient Grand Trunk Road Location</h3><p>Located on Grand Trunk Road near Etah Chungi, in Ram Sanehi Dham Colony — easy to reach on the main road.</p></div>
+      <div class="why-row rv" data-testid="why-enquiries"><span class="n">03</span><h3>Visit for Bike Repairs &amp; Spare Parts</h3><p>Stop by in person to talk about your bike, ask what can be done, or enquire about the part you need.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW TO GET HELP ============ -->
+<section class="sec steps-sec" id="help" aria-labelledby="help-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><span class="eyebrow">Visitor guide</span><h2 class="h2" id="help-title">How to get help</h2></div>
+      <p class="lead rv rv-d1">A simple guide for your first visit.</p>
+    </div>
+    <div class="steps">
+      <div class="road" aria-hidden="true"></div>
+      <div class="step rv" data-testid="step-1"><div class="step__badge"><b>1</b></div><div><h3>Find Our Workshop</h3><p>Use the Get Directions button to navigate to Grand Trunk Road, near Etah Chungi, Aligarh.</p></div></div>
+      <div class="step rv rv-d1" data-testid="step-2"><div class="step__badge"><b>2</b></div><div><h3>Explain Your Bike Problem</h3><p>Describe what you have noticed on your motorcycle or scooter — sounds, warning signs or anything that feels different.</p></div></div>
+      <div class="step rv rv-d2" data-testid="step-3"><div class="step__badge"><b>3</b></div><div><h3>Discuss the Required Work</h3><p>Talk through the repair or spare parts that may be needed and ask any questions before deciding.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY (hidden automatically until photos are added in CONFIG.gallery) ============ -->
+<section class="sec gallery is-hidden" id="gallery" aria-labelledby="gallery-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><span class="eyebrow">Workshop gallery</span><h2 class="h2" id="gallery-title">Inside the workshop</h2></div>
+      <p class="lead rv rv-d1">Photos from Ved Automobiles &amp; Bike Reparing Center, Aligarh.</p>
+    </div>
+    <div class="gal" id="galleryGrid" data-testid="gallery-grid"></div>
+  </div>
+</section>
+
+<!-- ============ CUSTOMER TRUST ============ -->
+<section class="trust" id="trust" aria-labelledby="trust-title">
+  <div class="wrap trust__in rv">
+    <div>
+      <h2 id="trust-title">Visited us? Your feedback helps other riders in Aligarh.</h2>
+      <div class="rating js-rating" data-testid="google-rating"><span class="stars" aria-hidden="true">★★★★★</span><span class="js-rating-text"></span></div>
+    </div>
+    <div class="contact-row">
+      <a class="btn btn--dark js-review is-hidden" href="#" target="_blank" rel="noopener" data-testid="google-review-btn">Read / write a Google review</a>
+      <a class="btn btn--dark js-directions" href="#" target="_blank" rel="noopener" data-testid="trust-maps-btn">View on Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LOCATION & CONTACT ============ -->
+<section class="sec location" id="location" aria-labelledby="location-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><span class="eyebrow">Location</span><h2 class="h2" id="location-title">Find the<br>workshop</h2></div>
+      <p class="lead rv rv-d1" style="color:#cbd5e1">Ved Automobiles &amp; Bike Reparing Center is on Grand Trunk Road near Etah Chungi, Aligarh.</p>
+    </div>
+    <div class="loc-grid" id="contact">
+      <div class="addr-card rv">
+        <div>
+          <p class="kv">Address</p>
+          <address class="addr js-address" id="addressText" data-testid="address-text"></address>
+        </div>
+        <div class="addr-actions">
+          <a class="btn js-directions" href="#" target="_blank" rel="noopener" data-testid="location-directions-btn">Get Directions
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg></a>
+          <button class="copy-btn" id="copyBtn" type="button" data-testid="copy-address-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+            <span>Copy address</span></button>
+        </div>
+        <div class="js-contact-block is-hidden">
+          <p class="kv">Contact</p>
+          <div class="contact-row">
+            <a class="btn btn--ghost js-call is-hidden" href="#" data-testid="location-call-btn">Call Now</a>
+            <a class="btn btn--wa js-wa is-hidden" href="#" target="_blank" rel="noopener" data-testid="location-whatsapp-btn">WhatsApp</a>
+          </div>
+        </div>
+        <p style="margin:0;color:#cbd5e1;font-size:.95rem" class="js-no-contact">The easiest way to reach us is to visit the workshop in person. Use the directions button to navigate there.</p>
+      </div>
+      <div class="map rv rv-d1">
+        <iframe id="mapFrame" title="Map showing Ved Automobiles & Bike Reparing Center, Etah Chungi, Aligarh" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-testid="google-map"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec faq" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <div class="rv"><span class="eyebrow">FAQ</span><h2 class="h2" id="faq-title">Good to<br>know</h2></div>
+    <div class="rv rv-d1">
+      <details data-testid="faq-1"><summary>Where is the workshop located?<span class="pm" aria-hidden="true"></span></summary>
+        <div class="ans">We are at <span class="js-address"></span>, near Etah Chungi.</div></details>
+      <details data-testid="faq-2"><summary>How do I get directions?<span class="pm" aria-hidden="true"></span></summary>
+        <div class="ans">Tap any <a class="js-directions" href="#" target="_blank" rel="noopener">Get Directions</a> button. It opens Google Maps with our business name and address so you can navigate straight to the workshop.</div></details>
+      <details data-testid="faq-3"><summary>How can I confirm whether a particular repair or part is available?<span class="pm" aria-hidden="true"></span></summary>
+        <div class="ans">Please visit the workshop and describe your bike and the problem or the part you need. You can confirm in person whether the work or part is available.</div></details>
+      <details data-testid="faq-5"><summary>Do you sell bike spare parts?<span class="pm" aria-hidden="true"></span></summary>
+        <div class="ans">Yes. We deal in two-wheeler spare parts, including engine-related and body-related parts for motorcycles and scooters. Please ask at the workshop about the specific part you need.</div></details>
+      <details data-testid="faq-6"><summary>Which bikes do you work on?<span class="pm" aria-hidden="true"></span></summary>
+        <div class="ans">We work on motorcycles and scooters, including popular brands such as Bajaj, TVS, Hero and Honda. Brand names are used for identification only.</div></details>
+      <details data-testid="faq-4"><summary>How do I contact the workshop?<span class="pm" aria-hidden="true"></span></summary>
+        <div class="ans js-faq-contact">At the moment, the best way is to visit us in person on Grand Trunk Road near Etah Chungi, Aligarh.</div></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a href="#home" class="brand" style="margin-bottom:1rem">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 3 57 17.5v29L32 61 7 46.5v-29z" fill="#111827" stroke="#F97316" stroke-width="3"/><path d="M19 21h8l5 15 5-15h8L35.5 45h-7z" fill="#F97316"/></svg>
+          <span><b>Ved Automobiles</b><small>& Bike Reparing Center</small></span>
+        </a>
+        <p style="max-width:40ch;margin:1rem 0 0">Two-wheeler repair, servicing and bike spare parts on Grand Trunk Road, near Etah Chungi, Aligarh.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#home">Home</a></li><li><a href="#services">Services</a></li><li><a href="#parts">Spare Parts</a></li><li><a href="#brands">Brands</a></li><li><a href="#why">Why Visit Us</a></li>
+          <li data-gallery-link><a href="#gallery">Gallery</a></li><li><a href="#location">Location</a></li><li><a href="#contact">Contact</a></li><li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <p class="js-address" style="margin:0 0 1rem"></p>
+        <a class="btn js-directions" href="#" target="_blank" rel="noopener" data-testid="footer-directions-btn">Get Directions</a>
+      </div>
+    </div>
+    <div class="wordmark" aria-hidden="true">Ved<span>.</span>Auto</div>
+    <div class="foot-bot">
+      <span data-testid="copyright">© <span id="year"></span> Ved Automobiles &amp; Bike Reparing Center. All rights reserved.</span>
+      <span>Aligarh, Uttar Pradesh</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile thumb-friendly action bar -->
+<div class="dock" id="dock">
+  <a class="btn js-directions" href="#" target="_blank" rel="noopener" data-testid="dock-directions-btn">Get Directions</a>
+  <a class="btn btn--ghost js-call is-hidden" href="#" data-testid="dock-call-btn">Call</a>
+</div>
+
+<script>
+/* =====================================================================
+   EDIT YOUR BUSINESS DETAILS HERE
+   - Leave a value as "" (empty) to keep it hidden on the website.
+   - Phone / WhatsApp: digits only with country code, e.g. "919876543210"
+   ===================================================================== */
+var CONFIG = {
+  name: "Ved Automobiles & Bike Reparing Center",
+  address: "Grand Trunk Rd, Ram Sanehi Dham Colony, New, Etah Chungi, Aligarh, Uttar Pradesh 202001, India",
+
+  phone: "",            // e.g. "919876543210"  -> shows "Call Now" buttons
+  whatsapp: "",         // e.g. "919876543210"  -> shows "WhatsApp" button
+  websiteUrl: "",       // e.g. "https://vedautomobiles.netlify.app/" -> canonical URL
+  googleReviewUrl: "",  // paste your Google Maps review link -> shows review button
+
+  // Google rating as shown on the listing. Set showRating:false to hide it.
+  showRating: true, rating: "5.0", reviewCount: 1,
+
+  /* SERVICES — proposed categories, to be approved by the owner.
+     Set show:false to hide one. Edit title/text freely.
+     icon options: "bike", "wrench", "brake", "engine", "battery", "check", "body", "mirror", "nut", "spark", "gear" */
+  services: [
+    { show: true, icon: "bike",   title: "Bike Servicing & Maintenance",          text: "Routine servicing, inspections and maintenance-related enquiries for motorcycles and scooters." },
+    { show: true, icon: "engine", title: "Engine Repair & Spare Parts",           text: "Engine-related repair enquiries and engine spare parts for two-wheelers." },
+    { show: true, icon: "body",   title: "Body Parts & Accessories",              text: "Enquiries about body panels, mudguards, mirrors, covers, indicators and other bike body parts." },
+    { show: true, icon: "brake",  title: "Brake & Clutch Repair",                 text: "Brake inspections, clutch-related issues, replacement and maintenance enquiries." },
+    { show: true, icon: "spark",  title: "Battery, Starter & Lighting Repairs",   text: "Battery checks, starting problems, wiring, indicators and lighting-related repairs for motorcycles and scooters." },
+    { show: true, icon: "wrench", title: "Mechanical Repairs & Parts Replacement", text: "General mechanical repair, replacement parts and maintenance enquiries." },
+    { show: true, icon: "gear",   title: "Two-Wheeler Spare Parts",               text: "Engine components, body components and other commonly required motorcycle and scooter spare parts." }
+  ],
+
+  /* BRANDS — shown as clean name cards (no logos). Brand names are for identification only. */
+  brands: ["Bajaj", "TVS", "Hero", "Honda"],
+
+  /* SPARE PARTS categories — no prices or stock claims. Same icon options as services. */
+  parts: [
+    { show: true, icon: "engine",  title: "Engine Parts",                   text: "Engine-related components for motorcycles and scooters." },
+    { show: true, icon: "body",    title: "Body Panels & Covers",           text: "Panels, mudguards, covers and other body parts." },
+    { show: true, icon: "brake",   title: "Brake & Clutch Parts",           text: "Brake and clutch components for two-wheelers." },
+    { show: true, icon: "mirror",  title: "Mirrors & Indicators",           text: "Mirrors, indicators and related fittings." },
+    { show: true, icon: "battery", title: "Batteries & Lighting Components", text: "Batteries, lamps and lighting-related parts." },
+    { show: true, icon: "nut",     title: "General Replacement Parts",      text: "Commonly required replacement parts for bikes." }
+  ],
+
+  /* GALLERY — add real workshop photos. Put the image file next to
+     index.html and write its name in src, e.g. src: "shop-exterior.jpg".
+     Slots with an empty src are hidden. If all are empty, the whole
+     Gallery section (and its menu link) is hidden. */
+  gallery: [
+    { src: "", alt: "Exterior of Ved Automobiles & Bike Reparing Center on Grand Trunk Road, Aligarh", caption: "Shop exterior" },
+    { src: "", alt: "Inside the two-wheeler repair workshop and spare parts shop at Etah Chungi, Aligarh", caption: "Workshop interior" },
+    { src: "", alt: "Motorcycle repair work in progress at Ved Automobiles, Aligarh", caption: "Repair work" },
+    { src: "", alt: "Bike spare parts and tools at Ved Automobiles workshop, Aligarh", caption: "Spare parts & tools" },
+    { src: "", alt: "Team at Ved Automobiles & Bike Reparing Center", caption: "Our team" }
+  ]
+};
+/* ===================== END OF EDITABLE SETTINGS ===================== */
+
+(function () {
+  var doc = document.documentElement;
+  doc.classList.add("js");
+  var $ = function (s, r) { return (r || document).querySelectorAll(s); };
+  var each = function (s, fn) { Array.prototype.forEach.call($(s), fn); };
+  var q = encodeURIComponent(CONFIG.name + ", " + CONFIG.address);
+  var dirUrl = "https://www.google.com/maps/dir/?api=1&destination=" + q;
+
+  each(".js-directions", function (a) { a.href = dirUrl; });
+  each(".js-address", function (el) { el.textContent = CONFIG.address; });
+  document.getElementById("mapFrame").src = "https://www.google.com/maps?q=" + q + "&output=embed";
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Phone / WhatsApp (hidden unless provided)
+  var phone = (CONFIG.phone || "").replace(/[^\d+]/g, "");
+  var wa = (CONFIG.whatsapp || "").replace(/\D/g, "");
+  if (phone) each(".js-call", function (a) { a.href = "tel:+" + phone.replace(/^\+/, ""); a.classList.remove("is-hidden"); });
+  if (phone) each(".js-parts-enquire", function (a) { a.href = "tel:+" + phone.replace(/^\+/, ""); });
+  if (wa) each(".js-wa", function (a) { a.href = "https://wa.me/" + wa; a.classList.remove("is-hidden"); });
+  if (phone || wa) {
+    each(".js-contact-block", function (el) { el.classList.remove("is-hidden"); });
+    each(".js-no-contact", function (el) { el.classList.add("is-hidden"); });
+    each(".js-faq-contact", function (el) {
+      el.textContent = "You can " + (phone ? "call us using the Call Now button" : "") + (phone && wa ? " or " : "") + (wa ? "message us on WhatsApp" : "") + ", or visit the workshop in person.";
+    });
+  }
+
+  // Review link + rating
+  if (CONFIG.googleReviewUrl) each(".js-review", function (a) { a.href = CONFIG.googleReviewUrl; a.classList.remove("is-hidden"); });
+  if (CONFIG.showRating && CONFIG.rating) {
+    each(".js-rating-text", function (el) { el.textContent = CONFIG.rating + " on Google · based on " + CONFIG.reviewCount + (CONFIG.reviewCount === 1 ? " review" : " reviews"); });
+  } else each(".js-rating", function (el) { el.classList.add("is-hidden"); });
+
+  // Canonical URL + structured data extras
+  if (CONFIG.websiteUrl) {
+    document.getElementById("canonical-link").href = CONFIG.websiteUrl;
+    document.getElementById("og-url").content = CONFIG.websiteUrl;
+  } else {
+    var c = document.getElementById("canonical-link"); c.parentNode.removeChild(c);
+    var o = document.getElementById("og-url"); o.parentNode.removeChild(o);
+  }
+  var ld = document.getElementById("ld-json"); var data = JSON.parse(ld.textContent);
+  if (CONFIG.websiteUrl) data.url = CONFIG.websiteUrl;
+  if (phone) data.telephone = "+" + phone.replace(/^\+/, "");
+  ld.textContent = JSON.stringify(data);
+
+  // Services
+  var ICONS = {
+    bike: '<circle cx="5" cy="16.5" r="3.5"/><circle cx="19" cy="16.5" r="3.5"/><path d="M5 16.5h4.5l2.5-4h5l2 4M8 10h5l1.5 2M15.5 7H18l1.5 4"/><path d="M9 10c0-1.5 1-2.5 2.5-2.5H13"/>',
+    body: '<path d="M2 16a10 10 0 0 1 20 0"/><path d="M6 16a6 6 0 0 1 12 0M2 16h4M18 16h4"/>',
+    mirror: '<ellipse cx="9" cy="8" rx="6" ry="4"/><path d="M13 11l5 9M16 20h4"/>',
+    nut: '<path d="M12 2 20.5 7v10L12 22 3.5 17V7z"/><circle cx="12" cy="12" r="3.5"/>',
+    spark: '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+    gear: '<circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="7"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>',
+    wrench: '<path d="M14.7 6.3a4 4 0 0 0 5 5L22 14l-8 8-2.6-2.6a4 4 0 0 0-5-5L2 10l8-8z" transform="scale(.9) translate(1 1)"/>',
+    brake: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3a9 9 0 0 1 9 9"/>',
+    engine: '<path d="M4 9h3l2-2h5l2 2h2v3h2v-2h1v6h-1v-2h-2v3h-3l-2 2H9l-2-2H4z"/>',
+    battery: '<rect x="3" y="7" width="16" height="11" rx="2"/><path d="M21 11v3M7 12.5h4M9 10.5v4M14 12.5h2"/>',
+    check: '<path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/>'
+  };
+  var grid = document.getElementById("serviceGrid"), n = 0, html = "";
+  CONFIG.services.forEach(function (s) {
+    if (!s.show) return; n++;
+    html += '<article class="card rv' + (n % 3 ? " rv-d" + (n % 3) : "") + '" data-testid="service-card-' + n + '">' +
+      '<div class="card__top"><div class="card__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + (ICONS[s.icon] || ICONS.check) + '</svg></div>' +
+      '<span class="card__no">' + (n < 10 ? "0" + n : n) + '</span></div>' +
+      '<div><h3></h3><p></p></div></article>';
+  });
+  html += '<article class="card card--cta rv" data-testid="services-cta-card"><div><h3>Not sure what\u2019s wrong?</h3><p>Bring your motorcycle or scooter to the workshop near Etah Chungi and explain what you have noticed.</p></div>' +
+    '<a class="btn js-directions" href="' + dirUrl + '" target="_blank" rel="noopener" data-testid="services-directions-btn">Get Directions</a></article>';
+  grid.insertAdjacentHTML("beforeend", html);
+  var visible = CONFIG.services.filter(function (s) { return s.show; });
+  Array.prototype.forEach.call(grid.querySelectorAll(".card:not(.card--cta)"), function (card, i) {
+    card.querySelector("h3").textContent = visible[i].title;
+    card.querySelector("p").textContent = visible[i].text;
+  });
+
+  // Brands (name cards only, no logos)
+  var wheel = '<svg class="bcard__wheel" viewBox="0 0 100 100" fill="none" stroke="#F97316" stroke-width="2" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="34"/><circle cx="50" cy="50" r="8"/><path d="M50 16v68M16 50h68M26 26l48 48M74 26 26 74"/></svg>';
+  document.getElementById("brandGrid").innerHTML = CONFIG.brands.map(function (b, i) {
+    return '<article class="bcard rv' + (i ? " rv-d" + Math.min(i, 3) : "") + '" data-testid="brand-card-' + b.toLowerCase() + '">' + wheel +
+      '<div class="bcard__top"><span>0' + (i + 1) + '</span><span>Two-wheeler</span></div>' +
+      '<div><h3 class="bcard__name">' + b.toUpperCase() + '<span></span></h3><p class="bcard__sub">Servicing · Repair · Parts enquiries</p></div></article>';
+  }).join("");
+
+  // Spare parts categories
+  var pn = 0;
+  document.getElementById("partsGrid").innerHTML = CONFIG.parts.filter(function (p) { return p.show; }).map(function (p) {
+    pn++;
+    return '<article class="pcard rv' + (pn % 3 ? " rv-d" + (pn % 3) : "") + '" data-testid="part-card-' + pn + '"><div class="pcard__art"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICONS[p.icon] || ICONS.nut) + '</svg></div>' +
+      '<div class="pcard__body"><h3>' + p.title.replace(/&/g, "&amp;") + '</h3><p>' + p.text.replace(/&/g, "&amp;") + '</p></div></article>';
+  }).join("");
+
+  // Gallery (only real photos; broken images remove themselves)
+  var photos = CONFIG.gallery.filter(function (g) { return g.src; });
+  if (photos.length) {
+    var gal = document.getElementById("galleryGrid");
+    photos.forEach(function (p, i) {
+      var f = document.createElement("figure"); f.className = "rv" + (i % 3 ? " rv-d" + (i % 3) : "");
+      var img = new Image(); img.src = p.src; img.alt = p.alt; img.loading = "lazy";
+      img.onerror = function () { f.remove(); if (!gal.children.length) hideGallery(); };
+      var cap = document.createElement("figcaption"); cap.textContent = p.caption;
+      f.appendChild(img); f.appendChild(cap); gal.appendChild(f);
+    });
+    document.getElementById("gallery").classList.remove("is-hidden");
+  } else hideGallery();
+  function hideGallery() {
+    document.getElementById("gallery").classList.add("is-hidden");
+    each("[data-gallery-link]", function (el) { el.classList.add("is-hidden"); });
+  }
+
+  // Copy address
+  var copyBtn = document.getElementById("copyBtn");
+  copyBtn.addEventListener("click", function () {
+    var done = function () { copyBtn.classList.add("ok"); copyBtn.querySelector("span").textContent = "Address copied"; setTimeout(function () { copyBtn.classList.remove("ok"); copyBtn.querySelector("span").textContent = "Copy address"; }, 2200); };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(CONFIG.address).then(done, fallback); else fallback();
+    function fallback() { var t = document.createElement("textarea"); t.value = CONFIG.address; document.body.appendChild(t); t.select(); try { document.execCommand("copy"); } catch (e) {} t.remove(); done(); }
+  });
+
+  // Mobile menu
+  var burger = document.getElementById("burger"), drawer = document.getElementById("drawer");
+  function setMenu(open) { document.body.classList.toggle("menu-open", open); burger.setAttribute("aria-expanded", open); drawer.setAttribute("aria-hidden", !open); document.body.style.overflow = open ? "hidden" : ""; }
+  burger.addEventListener("click", function () { setMenu(!document.body.classList.contains("menu-open")); });
+  each("#drawer a[href^='#']", function (a) { a.addEventListener("click", function () { setMenu(false); }); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
+
+  // Scroll reveals
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }); }, { threshold: 0.12, rootMargin: "0px 0px -5% 0px" });
+    each(".rv", function (el) { io.observe(el); });
+    // Active nav link
+    var navIO = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) each(".nav a", function (a) { a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id); }); }); }, { rootMargin: "-45% 0px -50% 0px" });
+    each("main section[id]", function (s) { navIO.observe(s); });
+  } else each(".rv", function (el) { el.classList.add("in"); });
+
+  // Header state, progress bar, dock, hero parallax
+  var header = document.getElementById("header"), prog = document.getElementById("progress"), dock = document.getElementById("dock");
+  var stage = document.getElementById("wheelStage"), tilt = document.getElementById("wheelTilt");
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches, ticking = false;
+  function onScroll() {
+    var y = window.scrollY, h = document.documentElement.scrollHeight - innerHeight;
+    header.classList.toggle("scrolled", y > 30);
+    prog.style.transform = "scaleX(" + (h > 0 ? y / h : 0) + ")";
+    dock.classList.toggle("show", y > innerHeight * 0.6);
+    if (!reduce && y < innerHeight * 1.2) stage.style.transform = "translate3d(0," + (y * 0.22) + "px,0) rotate(" + (y * 0.04) + "deg)";
+    ticking = false;
+  }
+  window.addEventListener("scroll", function () { if (!ticking) { requestAnimationFrame(onScroll); ticking = true; } }, { passive: true });
+  onScroll();
+  if (!reduce && window.matchMedia("(pointer:fine)").matches) {
+    var hero = document.getElementById("home");
+    hero.addEventListener("mousemove", function (e) {
+      var r = hero.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, yy = (e.clientY - r.top) / r.height - .5;
+      tilt.style.transform = "rotateY(" + (x * 22) + "deg) rotateX(" + (-yy * 22) + "deg)";
+    });
+    hero.addEventListener("mouseleave", function () { tilt.style.transform = ""; });
+  }
+})();
+</script>
+</body>
+</html>

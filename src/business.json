@@ -1,0 +1,287 @@
+{
+  "name": "Ved Automobiles & Bike Reparing Center",
+  "address": "Grand Trunk Rd, Ram Sanehi Dham Colony, New, Etah Chungi, Aligarh, Uttar Pradesh 202001, India",
+  "phone": "",
+  "whatsapp": "",
+  "websiteUrl": "https://ved-bike-repair.pages.dev/",
+  "googleReviewUrl": "",
+  "showRating": true,
+  "rating": "5.0",
+  "reviewCount": 1,
+  "services": [
+    {
+      "show": true,
+      "icon": "bike",
+      "title": "Bike Servicing & Maintenance",
+      "text": "Routine servicing, inspections and maintenance-related enquiries for motorcycles and scooters."
+    },
+    {
+      "show": true,
+      "icon": "engine",
+      "title": "Engine Repair & Spare Parts",
+      "text": "Engine-related repair enquiries and engine spare parts for two-wheelers."
+    },
+    {
+      "show": true,
+      "icon": "body",
+      "title": "Body Parts & Accessories",
+      "text": "Enquiries about body panels, mudguards, mirrors, covers, indicators and other bike body parts."
+    },
+    {
+      "show": true,
+      "icon": "brake",
+      "title": "Brake & Clutch Repair",
+      "text": "Brake inspections, clutch-related issues, replacement and maintenance enquiries."
+    },
+    {
+      "show": true,
+      "icon": "spark",
+      "title": "Battery, Starter & Lighting Repairs",
+      "text": "Battery checks, starting problems, wiring, indicators and lighting-related repairs for motorcycles and scooters."
+    },
+    {
+      "show": true,
+      "icon": "wrench",
+      "title": "Mechanical Repairs & Parts Replacement",
+      "text": "General mechanical repair, replacement parts and maintenance enquiries."
+    },
+    {
+      "show": true,
+      "icon": "gear",
+      "title": "Two-Wheeler Spare Parts",
+      "text": "Engine components, body components and other commonly required motorcycle and scooter spare parts."
+    }
+  ],
+  "brands": [
+    "Bajaj",
+    "TVS",
+    "Hero",
+    "Honda"
+  ],
+  "parts": [
+    {
+      "show": true,
+      "icon": "engine",
+      "title": "Engine Parts",
+      "text": "Engine-related components for motorcycles and scooters."
+    },
+    {
+      "show": true,
+      "icon": "body",
+      "title": "Body Panels & Covers",
+      "text": "Panels, mudguards, covers and other body parts."
+    },
+    {
+      "show": true,
+      "icon": "brake",
+      "title": "Brake & Clutch Parts",
+      "text": "Brake and clutch components for two-wheelers."
+    },
+    {
+      "show": true,
+      "icon": "mirror",
+      "title": "Mirrors & Indicators",
+      "text": "Mirrors, indicators and related fittings."
+    },
+    {
+      "show": true,
+      "icon": "battery",
+      "title": "Batteries & Lighting Components",
+      "text": "Batteries, lamps and lighting-related parts."
+    },
+    {
+      "show": true,
+      "icon": "nut",
+      "title": "General Replacement Parts",
+      "text": "Commonly required replacement parts for bikes."
+    }
+  ],
+  "gallery": [
+    {
+      "src": "",
+      "alt": "Exterior of Ved Automobiles & Bike Reparing Center on Grand Trunk Road, Aligarh",
+      "caption": "Shop exterior"
+    },
+    {
+      "src": "",
+      "alt": "Inside the two-wheeler repair workshop and spare parts shop at Etah Chungi, Aligarh",
+      "caption": "Workshop interior"
+    },
+    {
+      "src": "",
+      "alt": "Motorcycle repair work in progress at Ved Automobiles, Aligarh",
+      "caption": "Repair work"
+    },
+    {
+      "src": "",
+      "alt": "Bike spare parts and tools at Ved Automobiles workshop, Aligarh",
+      "caption": "Spare parts & tools"
+    },
+    {
+      "src": "",
+      "alt": "Team at Ved Automobiles & Bike Reparing Center",
+      "caption": "Our team"
+    }
+  ],
+  "seo": {
+    "title": "Bike Repair & Spare Parts Shop in Aligarh | Ved Automobiles & Bike Reparing Center",
+    "description": "Two-wheeler repair, motorcycle servicing and bike spare parts in Aligarh. Engine parts, body parts and mechanical repairs for Bajaj, TVS, Hero and Honda bikes near Etah Chungi, Grand Trunk Road.",
+    "keywords": "bike repair shop in Aligarh, bike spare parts shop in Aligarh, two wheeler repair Aligarh, motorcycle spare parts Aligarh, bike engine parts Aligarh, bike body parts Aligarh, bike mechanic Etah Chungi, motorcycle servicing Aligarh",
+    "ogTitle": "Ved Automobiles & Bike Reparing Center — Two-Wheeler Repair & Spare Parts in Aligarh",
+    "ogDescription": "Bike servicing, mechanical repairs, engine parts and body spare parts for motorcycles and scooters near Etah Chungi, Grand Trunk Road, Aligarh.",
+    "twitterTitle": "Ved Automobiles & Bike Reparing Center — Aligarh",
+    "twitterDescription": "Two-wheeler repair and bike spare parts near Etah Chungi, Grand Trunk Road, Aligarh."
+  },
+  "structuredData": {
+    "description": "Two-wheeler repair, motorcycle and scooter servicing, and bike spare parts including engine and body parts in Aligarh.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Grand Trunk Rd, Ram Sanehi Dham Colony, New, Etah Chungi",
+      "addressLocality": "Aligarh",
+      "addressRegion": "Uttar Pradesh",
+      "postalCode": "202001",
+      "addressCountry": "IN"
+    },
+    "areaServed": "Aligarh"
+  },
+  "branding": {
+    "top": "Ved Automobiles",
+    "bottom": "& Bike Reparing Center"
+  },
+  "content": {
+    "common": {
+      "directions": "Get Directions",
+      "callNow": "Call Now",
+      "call": "Call",
+      "whatsapp": "WhatsApp",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
+      "mainNavigation": "Main",
+      "mobileNavigation": "Mobile",
+      "homeLabel": "{name} — home"
+    },
+    "navigation": [
+      { "label": "Home", "href": "#home", "header": true },
+      { "label": "Services", "href": "#services", "header": true },
+      { "label": "Spare Parts", "href": "#parts", "header": true },
+      { "label": "Brands", "href": "#brands", "header": false },
+      { "label": "Why Visit Us", "href": "#why", "header": true },
+      { "label": "Gallery", "href": "#gallery", "header": true },
+      { "label": "Location", "href": "#location", "header": true },
+      { "label": "Contact", "href": "#contact", "header": true },
+      { "label": "FAQ", "href": "#faq", "header": false }
+    ],
+    "hero": {
+      "location": "Etah Chungi, Aligarh",
+      "heading": ["Complete", "Two-Wheeler", "Repair", "Spare Parts"],
+      "headingJoiner": "&",
+      "highlight": "Your Local Destination for Bike Repairs & Spare Parts",
+      "description": "Bike servicing, mechanical repairs, engine parts and body spare parts — all at {name} in Aligarh.",
+      "servicesButton": "Explore Our Services",
+      "partsButton": "View Spare Parts",
+      "meta": [
+        { "label": "Where", "value": "Grand Trunk Road" },
+        { "label": "Landmark", "value": "Near Etah Chungi" },
+        { "label": "For", "value": "Motorcycles & Scooters" }
+      ],
+      "wheelLocation": "GT Road · Aligarh",
+      "wheelLabels": ["Repair", "Spare Parts"]
+    },
+    "marquee": ["Bike Repair Aligarh", "Bike Spare Parts", "Engine Parts", "Body Parts", "Motorcycle Servicing", "Etah Chungi"],
+    "services": {
+      "eyebrow": "Two-wheeler repair",
+      "title": ["Our services", "& spare parts"],
+      "lead": "Motorcycle and scooter servicing, repairs and spare parts at our workshop near Etah Chungi, Aligarh. Bring your bike and tell us what you need.",
+      "ctaTitle": "Not sure what’s wrong?",
+      "ctaText": "Bring your motorcycle or scooter to the workshop near Etah Chungi and explain what you have noticed.",
+      "note": "Availability of a particular repair or spare part should be confirmed at the workshop."
+    },
+    "brands": {
+      "eyebrow": "Popular brands",
+      "title": ["Bike brands", "we work with"],
+      "lead": "Two-wheeler servicing, repair and spare parts enquiries for popular bike brands.",
+      "category": "Two-wheeler",
+      "description": "Servicing · Repair · Parts enquiries",
+      "imageAlt": "{brand} motorcycle brand",
+      "disclaimer": "Brand names are used for identification purposes only."
+    },
+    "parts": {
+      "eyebrow": "Spare parts",
+      "title": ["Bike spare parts", "& components"],
+      "lead": "Explore engine-related, body-related and general replacement parts for motorcycles and scooters.",
+      "ctaTitle": "Need a specific part?",
+      "ctaText": "Ask at the workshop about the part your motorcycle or scooter needs.",
+      "button": "Enquire About Spare Parts"
+    },
+    "why": {
+      "eyebrow": "Why visit us",
+      "title": ["Right on the", "GT Road"],
+      "lead": "A neighbourhood two-wheeler workshop and spare parts shop that is simple to find for riders around Etah Chungi.",
+      "items": [
+        { "title": "Local Workshop in Aligarh", "text": "A bike repair and spare parts workshop based in Aligarh for motorcycle and scooter riders in and around the city." },
+        { "title": "Convenient Grand Trunk Road Location", "text": "Located on Grand Trunk Road near Etah Chungi, in Ram Sanehi Dham Colony — easy to reach on the main road." },
+        { "title": "Visit for Bike Repairs & Spare Parts", "text": "Stop by in person to talk about your bike, ask what can be done, or enquire about the part you need." }
+      ]
+    },
+    "steps": {
+      "eyebrow": "Visitor guide",
+      "title": ["How to get help"],
+      "lead": "A simple guide for your first visit.",
+      "items": [
+        { "title": "Find Our Workshop", "text": "Use the Get Directions button to navigate to Grand Trunk Road, near Etah Chungi, Aligarh." },
+        { "title": "Explain Your Bike Problem", "text": "Describe what you have noticed on your motorcycle or scooter — sounds, warning signs or anything that feels different." },
+        { "title": "Discuss the Required Work", "text": "Talk through the repair or spare parts that may be needed and ask any questions before deciding." }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "Workshop gallery",
+      "title": ["Inside the workshop"],
+      "lead": "Photos from {name}, Aligarh."
+    },
+    "trust": {
+      "title": "Visited us? Your feedback helps other riders in Aligarh.",
+      "ratingText": "{rating} on Google · based on {reviewCount} {reviews}",
+      "reviewSingular": "review",
+      "reviewPlural": "reviews",
+      "reviewButton": "Read / write a Google review",
+      "mapsButton": "View on Google Maps"
+    },
+    "location": {
+      "eyebrow": "Location",
+      "title": ["Find the", "workshop"],
+      "lead": "{name} is on Grand Trunk Road near Etah Chungi, Aligarh.",
+      "addressLabel": "Address",
+      "contactLabel": "Contact",
+      "copyButton": "Copy address",
+      "copiedButton": "Address copied",
+      "noContact": "The easiest way to reach us is to visit the workshop in person. Use the directions button to navigate there.",
+      "mapTitle": "Map showing {name}, Etah Chungi, Aligarh"
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": ["Good to", "know"],
+      "items": [
+        { "question": "Where is the workshop located?", "answer": "We are at {address}, near Etah Chungi." },
+        { "question": "How do I get directions?", "type": "directions", "answer": "Tap any {directions} button. It opens Google Maps with our business name and address so you can navigate straight to the workshop." },
+        { "question": "How can I confirm whether a particular repair or part is available?", "answer": "Please visit the workshop and describe your bike and the problem or the part you need. You can confirm in person whether the work or part is available." },
+        { "question": "Do you sell bike spare parts?", "answer": "Yes. We deal in two-wheeler spare parts, including engine-related and body-related parts for motorcycles and scooters. Please ask at the workshop about the specific part you need." },
+        { "question": "Which bikes do you work on?", "answer": "We work on motorcycles and scooters, including popular brands such as Bajaj, TVS, Hero and Honda. Brand names are used for identification only." },
+        { "question": "How do I contact the workshop?", "type": "contact" }
+      ],
+      "contact": {
+        "none": "At the moment, the best way is to visit us in person on Grand Trunk Road near Etah Chungi, Aligarh.",
+        "phone": "You can call us using the Call Now button, or visit the workshop in person.",
+        "whatsapp": "You can message us on WhatsApp, or visit the workshop in person.",
+        "both": "You can call us using the Call Now button or message us on WhatsApp, or visit the workshop in person."
+      }
+    },
+    "footer": {
+      "summary": "Two-wheeler repair, servicing and bike spare parts on Grand Trunk Road, near Etah Chungi, Aligarh.",
+      "exploreLabel": "Explore",
+      "visitLabel": "Visit",
+      "wordmark": ["Ved", ".", "Auto"],
+      "copyright": "© {year} {name}. All rights reserved.",
+      "location": "Aligarh, Uttar Pradesh"
+    }
+  }
+}
