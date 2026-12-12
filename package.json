@@ -1,43 +1,49 @@
 {
-  "name": "ved-bike-repair-react",
-  "version": "1.0.0",
-  "private": true,
-  "type": "module",
-  "description": "React-only static website for Ved Automobiles & Bike Reparing Center, Aligarh",
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build && node scripts/prerender.mjs && node scripts/verify-build.mjs",
-    "preview": "vite preview",
-    "check": "node scripts/verify-build.mjs",
-    "format": "prettier --write \"src/*.jsx\"",
-    "format:check": "prettier --check \"src/*.jsx\""
-  },
-  "dependencies": {
-    "react": "19.3.1",
-    "react-dom": "19.3.1"
-  },
-  "devDependencies": {
-    "@vitejs/plugin-react": "6.3.1",
-    "prettier": "3.10.2",
-    "vite": "8.4.2"
-  },
-  "prettier": {
-    "overrides": [
-      {
-        "files": "src/*.jsx",
-        "options": {
-          "tabWidth": 4,
-          "useTabs": false,
-          "printWidth": 120,
-          "singleQuote": true,
-          "jsxSingleQuote": false,
-          "semi": true,
-          "endOfLine": "lf"
-        }
-      }
-    ]
-  },
-  "engines": {
-    "node": ">=22.12.0"
-  }
+	"name": "ved-bike-repair-react",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"description": "React-only static website for Ved Automobiles & Bike Reparing Center, Aligarh",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build && node scripts/prerender.mjs && node scripts/verify-build.mjs",
+		"preview": "vite preview",
+		"check": "node scripts/verify-build.mjs",
+		"format": "prettier --write \"src/**/*.{jsx,js,mjs,json,css}\" \"scripts/*.mjs\" vite.config.js index.html package.json",
+		"format:check": "prettier --check \"src/**/*.{jsx,js,mjs,json,css}\" \"scripts/*.mjs\" vite.config.js index.html package.json"
+	},
+	"dependencies": {
+		"react": "19.3.1",
+		"react-dom": "19.3.1"
+	},
+	"devDependencies": {
+		"@vitejs/plugin-react": "6.3.1",
+		"prettier": "3.10.2",
+		"vite": "8.4.2"
+	},
+	"prettier": {
+		"overrides": [
+			{
+				"files": [
+					"src/**/*.{jsx,js,mjs,json,css}",
+					"scripts/*.mjs",
+					"vite.config.js",
+					"index.html",
+					"package.json"
+				],
+				"options": {
+					"tabWidth": 4,
+					"useTabs": true,
+					"printWidth": 120,
+					"singleQuote": true,
+					"jsxSingleQuote": false,
+					"semi": true,
+					"endOfLine": "lf"
+				}
+			}
+		]
+	},
+	"engines": {
+		"node": ">=22.12.0"
+	}
 }

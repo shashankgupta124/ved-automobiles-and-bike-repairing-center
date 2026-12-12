@@ -10,11 +10,13 @@ Verified on 12 December 2026 with Node.js 22.20.0 and headless Chrome 158.0.8127
 - Business details, page copy, navigation, FAQs, SEO and structured business information are editable in `business.json`.
 - Preserved all existing business values and recent changes, including the back-to-top control and full-color map. Added theme preset settings and shared accent styles. The favicon and HTML backup are unchanged; the backup SHA-256 remains `BBA213EDB6DC331889E6BADFA431CB9135737F60F3EDBF37E530499009A90FAA`.
 
-## JSX formatting
+## Code formatting
 
 - Prettier **3.10.2** is pinned as a development dependency and recorded in the lockfile. Configuration is stored in `package.json`, with no additional formatter configuration file.
-- All four JSX files use four spaces per indentation level, LF endings, single JavaScript quotes, double JSX quotes and semicolons. `.editorconfig` has matching JSX-specific indentation settings.
-- `npm run format:check` and `prettier --debug-check "src/*.jsx"` both passed. No literal tabs or CRLF endings remain in JSX. The formatter commands target JSX only.
+- All editable code uses actual tab characters with tab width 4 and LF endings. JavaScript uses single quotes, JSX attributes use double quotes, and semicolons are preserved. Prettier and `.editorconfig` have matching tab settings.
+- Formatting covers all six source files, both build scripts, `vite.config.js`, `index.html` and `package.json`. The generated npm lockfile, build artifacts, dependencies, Markdown documents and original HTML backup are excluded.
+- Prettier's `--debug-check` passed on all 11 code/config files before conversion. `npm run format:check` passed after conversion, and resolved formatter options confirm `useTabs: true` and `tabWidth: 4` for every target. Comment padding and text spacing remain where needed.
+- The tab conversion produced byte-for-byte identical production JavaScript and CSS. Rendered React page markup, structured data and parsed business data match the previous build; the lockfile and original HTML backup are unchanged. This formatting-only change did not require repeating the 62 browser behavior checks from the theme feature.
 
 ## Production build
 

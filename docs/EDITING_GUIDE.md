@@ -95,9 +95,9 @@ The six source files stay directly inside `src/`. `App` imports `Page` and `UI`;
 
 The original single-file reference remains unchanged in `backup/original-index.html`.
 
-## Keep JSX formatting consistent
+## Keep code formatting consistent
 
-Use **four spaces**, rather than literal tab characters, for each indentation level. After changing JSX, run:
+Use **actual tab characters** for indentation, displayed with **Tab Size 4**. After changing code, run:
 
 ```bash
 npm run format
@@ -109,7 +109,9 @@ To check formatting without rewriting files, run:
 npm run format:check
 ```
 
-The commands format/check `App.jsx`, `Page.jsx`, `UI.jsx` and `main.jsx`. They do not format the content JSON, CSS, documentation or HTML backup. The JSX formatting settings are stored in the `prettier` section of `package.json`; `.editorconfig` also specifies four-space JSX indentation. Prettier is a development tool and is not shipped as part of the website.
+The commands format/check JSX, JavaScript, JSON and CSS files under `src/`, the build scripts under `scripts/`, and the root `vite.config.js`, `index.html` and `package.json`. The configuration uses `useTabs: true` and `tabWidth: 4` in the `prettier` section of `package.json`; `.editorconfig` specifies matching tab indentation and tab width. Prettier is a development tool and is not shipped as part of the website.
+
+The commands exclude `node_modules/`, `dist/`, `package-lock.json`, documentation and the original HTML backup. The generated lockfile keeps npm's formatting. Spaces may still appear inside text, comments or alignment; code indentation uses tabs.
 
 ## Before publishing
 

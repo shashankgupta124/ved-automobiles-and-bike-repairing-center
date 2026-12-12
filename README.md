@@ -53,16 +53,18 @@ Use the floating palette button at the bottom-left of the website to choose Oran
 
 The picker sits above the mobile action bar and hides while the mobile menu is open. If browser storage is unavailable, color switching still works for the current visit. Buttons, inline artwork, progress indicators, shadows and gradients follow the selected accent; neutral backgrounds, Google Maps, WhatsApp branding and the favicon retain their existing colors.
 
-## Format JSX
+## Format code
 
-All four JSX files use **four spaces per indentation level**, LF line endings, single JavaScript quotes and double JSX attribute quotes. Run:
+Editable code uses **actual tab characters with Tab Size 4** and LF line endings. JavaScript uses single quotes, and JSX attributes use double quotes. Run:
 
 ```bash
 npm run format
 npm run format:check
 ```
 
-The first command formats JSX; the second checks it without changing files. Prettier is pinned as a development dependency, with settings in `package.json` and matching indentation in `.editorconfig`. These commands only target `src/*.jsx`.
+The first command formats the code; the second checks it without changing files. Prettier is pinned as a development dependency, with `useTabs: true` and `tabWidth: 4` in `package.json`, plus matching settings in `.editorconfig`.
+
+The commands cover JSX, JavaScript, JSON and CSS under `src/`, the build scripts, `vite.config.js`, `index.html` and `package.json`. Dependencies, generated build files, the npm lockfile, documentation and the original HTML backup are excluded.
 
 ## Complete beginner guides
 
