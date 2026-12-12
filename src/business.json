@@ -148,6 +148,12 @@
     "top": "Ved Automobiles",
     "bottom": "& Bike Reparing Center"
   },
+  "themePresets": [
+    { "id": "orange", "name": "Orange", "color": "#F97316", "darkColor": "#C2560C" },
+    { "id": "blue", "name": "Blue", "color": "#3B82F6", "darkColor": "#2563EB" },
+    { "id": "green", "name": "Green", "color": "#16A34A", "darkColor": "#15803D" },
+    { "id": "purple", "name": "Purple", "color": "#A855F7", "darkColor": "#9333EA" }
+  ],
   "content": {
     "common": {
       "directions": "Get Directions",
@@ -159,7 +165,8 @@
       "mainNavigation": "Main",
       "mobileNavigation": "Mobile",
       "homeLabel": "{name} — home",
-	  "backToTop": "Back to top"
+      "backToTop": "Back to top",
+      "themePicker": "Choose theme color"
     },
     "navigation": [
       { "label": "Home", "href": "#home", "header": true },

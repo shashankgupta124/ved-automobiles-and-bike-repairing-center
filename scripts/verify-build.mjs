@@ -15,6 +15,7 @@ const whatsapp = String(business.whatsapp || '').replace(/\D/g, '');
 const hasGallery = business.gallery.some(photo => photo.src);
 const schemaText = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1];
 const schema = schemaText ? JSON.parse(schemaText) : {};
+const orangeOption = (html.match(/<button\b[^>]*>/g) || []).find(tag => tag.includes('data-testid="theme-option-orange"'));
 const checks = [
   ['Real React-rendered HTML', html.includes('id="hero-title"') && html.includes('id="services"')],
   ['Business name', schema.name === business.name],
@@ -29,6 +30,8 @@ const checks = [
   ['Review button follows review URL', hasTestId('google-review-btn') === Boolean(business.googleReviewUrl)],
   ['Rating follows visibility setting', hasTestId('google-rating') === Boolean(business.showRating && business.rating)],
   ['FAQ items match content', (html.match(/data-testid="faq-\d+"/g) || []).length === business.content.faq.items.length],
+  ['Theme picker includes all presets', hasTestId('theme-picker-toggle') && business.themePresets.every(preset => hasTestId(`theme-option-${preset.id}`))],
+  ['Orange is the default preset', Boolean(orangeOption?.includes('aria-pressed="true"'))],
   ['Canonical URL follows website setting', html.includes('rel="canonical"') === Boolean(business.websiteUrl) && (!business.websiteUrl || schema.url === business.websiteUrl)],
   ['Text placeholders resolved', !/\{(?:name|address|year|rating|reviewCount|reviews|brand|directions)\}/.test(html)],
   ['No prohibited vehicle descriptions', !/\bpetrol\b|electric vehicles|bicycles|cycling vehicles/i.test(html)],

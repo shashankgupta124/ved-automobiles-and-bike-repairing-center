@@ -34,6 +34,7 @@ The website has **six source files**. `App.jsx` handles page composition, galler
 |---|---|
 | Phone, WhatsApp, address, services, brands, gallery | `src/business.json` |
 | All page text, headings, menu labels, buttons, FAQs | `src/business.json` → `content` |
+| Theme color choices and their names | `src/business.json` → `themePresets` |
 | SEO title, description and structured business address | `src/business.json` → `seo` / `structuredData` |
 | Colours, fonts, spacing and mobile layout | `src/site.css` |
 | Page section layouts, contact section and FAQs | `src/Page.jsx` — search for the section name |
@@ -45,6 +46,12 @@ The website has **six source files**. `App.jsx` handles page composition, galler
 Empty phone, WhatsApp and gallery entries remain hidden. Check any service descriptions with the business owner before publishing.
 
 Build scripts and configuration stay outside `src/`; everyday content and design edits only need the files listed above. Keep `node_modules/` for installed dependencies and upload the generated `dist/` directory when using static hosting.
+
+## Change the theme color
+
+Use the floating palette button at the bottom-left of the website to choose Orange, Blue, Green or Purple. Orange is selected for first-time visitors. Your choice is saved in this browser for this website and restored after reloading. Choose Orange to return to the default.
+
+The picker sits above the mobile action bar and hides while the mobile menu is open. If browser storage is unavailable, color switching still works for the current visit. Buttons, inline artwork, progress indicators, shadows and gradients follow the selected accent; neutral backgrounds, Google Maps, WhatsApp branding and the favicon retain their existing colors.
 
 ## Format JSX
 

@@ -196,7 +196,7 @@ function Brands() {
                                         className="bcard__wheel"
                                         viewBox="0 0 100 100"
                                         fill="none"
-                                        stroke="#F97316"
+                                        stroke="var(--accent)"
                                         strokeWidth="2"
                                         aria-hidden="true"
                                     >

@@ -25,6 +25,8 @@ Open **`src/business.json`**. All editable website text and business details are
 | Questions and answers | `content.faq.items` |
 | Contact FAQ for each phone/WhatsApp combination | `content.faq.contact` |
 | Shared button labels | `content.common` |
+| Color picker label | `content.common.themePicker` |
+| Theme presets and their names | `themePresets` |
 | Footer text | `content.footer` |
 
 Leave phone or WhatsApp blank (`""`) to hide the corresponding buttons. Set any service/part's `show` to `false` to hide that card.
@@ -66,6 +68,20 @@ To add a verified/approved image later, put it into `public/images/` and change 
 ```
 
 Use only image assets you have permission to publish. Brand names do not imply official dealership affiliation.
+
+## Change theme colors
+
+The floating palette at the bottom-left offers four presets. Visitors can change colors without reloading; their choice is remembered in that browser for this website. Orange is the first-visit default and the fallback for an unknown saved choice. Selection still works when browser storage is blocked.
+
+Edit `themePresets` in `src/business.json`. Each entry contains a stable `id`, a displayed `name`, a main `color` and a darker `darkColor`. Use six-digit hexadecimal values, for example:
+
+```json
+{ "id": "orange", "name": "Orange", "color": "#F97316", "darkColor": "#C2560C" }
+```
+
+Keep the `orange` entry as the default. Keep existing IDs when renaming a color so saved preferences continue to work. The code derives RGB shadow/glow colors automatically. Main color backgrounds use dark text; the picker and back-to-top darker hover backgrounds use white icons.
+
+The controls live in the `THEME COLOR PICKER` section of `src/UI.jsx`. Styling lives in `src/site.css`, using `--accent`, `--accent-dark` and `--accent-rgb`; existing `--orange` variables are aliases. Inline SVG artwork also uses `--accent`. The original neutral backgrounds and third-party brand/map colors are preserved.
 
 ## Change layout/design
 

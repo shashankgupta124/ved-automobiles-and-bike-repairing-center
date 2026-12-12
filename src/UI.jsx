@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useState } from 'react';
+import { Fragment, useEffect, useRef, useState } from 'react';
 import business from './business.json';
 
 // Shared controls, text/URL helpers and SVG artwork.
@@ -193,8 +193,8 @@ function BrandMark({ inFooter = false }) {
             style={inFooter ? { marginBottom: '1rem' } : undefined}
         >
             <svg viewBox="0 0 64 64" aria-hidden="true">
-                <path d="M32 3 57 17.5v29L32 61 7 46.5v-29z" fill="#111827" stroke="#F97316" strokeWidth="3" />
-                <path d="M19 21h8l5 15 5-15h8L35.5 45h-7z" fill="#F97316" />
+                <path d="M32 3 57 17.5v29L32 61 7 46.5v-29z" fill="#111827" stroke="var(--accent)" strokeWidth="3" />
+                <path d="M19 21h8l5 15 5-15h8L35.5 45h-7z" fill="var(--accent)" />
             </svg>
             <span>
                 <b>{business.branding.top}</b>
@@ -306,10 +306,10 @@ export function HeroWheel() {
             <div className="wheel-tilt" id="wheelTilt">
                 <div className="wheel-in" style={{ position: 'absolute', inset: 0 }}>
                     <svg viewBox="0 0 400 400" className="spin-r">
-                        <g fill="none" stroke="#F97316" strokeWidth="2">
+                        <g fill="none" stroke="var(--accent)" strokeWidth="2">
                             <circle cx="200" cy="200" r="194" strokeOpacity=".25" strokeDasharray="2 10" />
                         </g>
-                        <g stroke="#F97316" strokeWidth="3">
+                        <g stroke="var(--accent)" strokeWidth="3">
                             <line x1="200" y1="4" x2="200" y2="22" />
                             <line x1="200" y1="378" x2="200" y2="396" />
                             <line x1="4" y1="200" x2="22" y2="200" />
@@ -334,8 +334,8 @@ export function HeroWheel() {
                             strokeDasharray="6 8"
                         />
                         <circle cx="200" cy="200" r="134" fill="#090B0F" stroke="#374151" strokeWidth="3" />
-                        <circle cx="200" cy="200" r="96" fill="none" stroke="#F97316" strokeWidth="3" />
-                        <g fill="#111827" stroke="#F97316" strokeWidth="1.5">
+                        <circle cx="200" cy="200" r="96" fill="none" stroke="var(--accent)" strokeWidth="3" />
+                        <g fill="#111827" stroke="var(--accent)" strokeWidth="1.5">
                             {[
                                 [200, 130],
                                 [200, 270],
@@ -357,9 +357,9 @@ export function HeroWheel() {
                             <line x1="200" y1="200" x2="87.4" y2="135" />
                             <line x1="200" y1="200" x2="200" y2="330" />
                         </g>
-                        <circle cx="200" cy="200" r="38" fill="#F97316" />
+                        <circle cx="200" cy="200" r="38" fill="var(--accent)" />
                         <path d="M200 176 221 188v24l-21 12-21-12v-24z" fill="#090B0F" />
-                        <circle cx="200" cy="200" r="7" fill="#F97316" />
+                        <circle cx="200" cy="200" r="7" fill="var(--accent)" />
                     </svg>
                 </div>
                 <span className="tag tag--a">
@@ -373,6 +373,7 @@ export function HeroWheel() {
     );
 }
 
+// ==================== BACK TO TOP ====================
 export function BackToTop() {
     const scrollToTop = () => {
         const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -405,5 +406,127 @@ export function BackToTop() {
                 <path d="M12 19V5M5 12l7-7 7 7" />
             </svg>
         </button>
+    );
+}
+
+// ==================== THEME COLOR PICKER ====================
+const themeStorageKey = 'ved-theme-color';
+
+function applyTheme(preset) {
+    const root = document.documentElement;
+    const hex = preset.color.slice(1);
+    const rgb = [0, 2, 4].map((position) => parseInt(hex.slice(position, position + 2), 16)).join(', ');
+    root.style.setProperty('--accent', preset.color);
+    root.style.setProperty('--accent-dark', preset.darkColor);
+    root.style.setProperty('--accent-rgb', rgb);
+    root.dataset.theme = preset.id;
+}
+
+export function ThemePicker() {
+    const presets = business.themePresets;
+    const [selected, setSelected] = useState('orange');
+    const [open, setOpen] = useState(false);
+    const containerRef = useRef(null);
+    const triggerRef = useRef(null);
+
+    // Start server rendering and hydration with orange, then restore the browser preference.
+    useEffect(() => {
+        let saved;
+        try {
+            saved = window.localStorage.getItem(themeStorageKey);
+        } catch {
+            // Storage may be unavailable; the picker still works for this visit.
+        }
+        const preset = presets.find((item) => item.id === saved) || presets.find((item) => item.id === 'orange');
+        applyTheme(preset);
+        setSelected(preset.id);
+    }, [presets]);
+
+    useEffect(() => {
+        if (!open) return;
+        const closeOutside = (event) => {
+            if (!containerRef.current?.contains(event.target)) setOpen(false);
+        };
+        const closeOnEscape = (event) => {
+            if (event.key === 'Escape') {
+                setOpen(false);
+                triggerRef.current?.focus();
+            }
+        };
+        document.addEventListener('click', closeOutside);
+        document.addEventListener('keydown', closeOnEscape);
+        return () => {
+            document.removeEventListener('click', closeOutside);
+            document.removeEventListener('keydown', closeOnEscape);
+        };
+    }, [open]);
+
+    const selectTheme = (preset) => {
+        applyTheme(preset);
+        setSelected(preset.id);
+        try {
+            window.localStorage.setItem(themeStorageKey, preset.id);
+        } catch {
+            // Apply the selection even when it cannot be saved.
+        }
+    };
+
+    return (
+        <div className="theme-picker" ref={containerRef}>
+            <button
+                ref={triggerRef}
+                type="button"
+                className="theme-picker__toggle"
+                aria-label={common.themePicker}
+                title={common.themePicker}
+                aria-expanded={open}
+                aria-controls="theme-picker-panel"
+                onClick={() => setOpen((value) => !value)}
+                data-testid="theme-picker-toggle"
+            >
+                <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                >
+                    <path d="M12 22a10 10 0 1 1 10-10 4 4 0 0 1-4 4h-2a2 2 0 0 0-2 2 2 2 0 0 1-2 4Z" />
+                    <circle cx="7.5" cy="10" r="0.7" fill="currentColor" />
+                    <circle cx="10" cy="6.5" r="0.7" fill="currentColor" />
+                    <circle cx="15" cy="6.5" r="0.7" fill="currentColor" />
+                    <circle cx="17.5" cy="10" r="0.7" fill="currentColor" />
+                </svg>
+            </button>
+            <div
+                id="theme-picker-panel"
+                className="theme-picker__panel"
+                role="group"
+                aria-label={common.themePicker}
+                hidden={!open}
+            >
+                {presets.map((preset) => (
+                    <button
+                        key={preset.id}
+                        type="button"
+                        className="theme-picker__option"
+                        aria-pressed={selected === preset.id}
+                        onClick={() => selectTheme(preset)}
+                        data-testid={`theme-option-${preset.id}`}
+                    >
+                        <span
+                            className="theme-picker__swatch"
+                            style={{ backgroundColor: preset.color }}
+                            aria-hidden="true"
+                        >
+                            {selected === preset.id ? '✓' : ''}
+                        </span>
+                        <span>{preset.name}</span>
+                    </button>
+                ))}
+            </div>
+        </div>
     );
 }
