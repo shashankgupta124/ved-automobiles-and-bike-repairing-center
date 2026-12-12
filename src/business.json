@@ -158,7 +158,8 @@
       "closeMenu": "Close menu",
       "mainNavigation": "Main",
       "mobileNavigation": "Mobile",
-      "homeLabel": "{name} — home"
+      "homeLabel": "{name} — home",
+	  "backToTop": "Back to top"
     },
     "navigation": [
       { "label": "Home", "href": "#home", "header": true },

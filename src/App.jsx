@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import business from './business.json';
 import Page from './Page';
-import { Header, Footer, MobileDock } from './UI';
+import { Header, Footer, MobileDock, BackToTop } from './UI';
 
 // Page composition, gallery state and scroll effects live here.
 // Edit content in business.json, sections in Page.jsx, shared UI in UI.jsx.
@@ -52,6 +52,7 @@ export default function App() {
         const header = document.getElementById('header');
         const progress = document.getElementById('progress');
         const dock = document.getElementById('dock');
+		const backToTop = document.getElementById('backToTop');
         const stage = document.getElementById('wheelStage');
         const tilt = document.getElementById('wheelTilt');
         const hero = document.getElementById('home');
@@ -63,6 +64,9 @@ export default function App() {
             header.classList.toggle('scrolled', y > 30);
             progress.style.transform = `scaleX(${height > 0 ? Math.min(1, Math.max(0, y / height)) : 0})`;
             dock.classList.toggle('show', y > window.innerHeight * 0.6);
+
+			backToTop?.classList.toggle('show', y > window.innerHeight * 0.6);
+
             if (!reduceMotion && y < window.innerHeight * 1.2) {
                 stage.style.transform = `translate3d(0,${y * 0.22}px,0) rotate(${y * 0.04}deg)`;
             }
@@ -105,6 +109,7 @@ export default function App() {
             <Page photos={photos} onImageError={markBroken} />
             <Footer hasGallery={photos.length > 0} />
             <MobileDock />
+			<BackToTop />
         </>
     );
 }
